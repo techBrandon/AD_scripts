@@ -1,0 +1,1 @@
+Just some crappy scripts created with the help of AI to provision users and groups randomly. The intention is to help spin up labs of similar size to a client in order to better simulate production environments.
